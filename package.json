@@ -1,0 +1,14 @@
+{
+  "name": "node-ebook-convert",
+  "version": "1.0.0",
+  "description": "Standalone Node.js ebook conversion package",
+  "type": "commonjs",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node -e \"const p=require('./src'); if(!p.getSupportedInputFormats().length) throw new Error('format registry is empty'); console.log('self-check passed')\""
+  },
+  "license": "GPL-3.0"
+}
