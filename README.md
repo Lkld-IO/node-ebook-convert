@@ -5,7 +5,7 @@ Standalone Node.js conversion package with no external dependencies.
 ## Install
 
 ```bash
-npm install node-ebook-convert
+npm install github:Lkld-IO/node-ebook-convert
 ```
 
 ## Usage
